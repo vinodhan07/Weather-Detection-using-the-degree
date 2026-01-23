@@ -1,9 +1,4 @@
-Below is a **clean, copy-and-paste ready `README.md`** file.
-You can directly paste this into your GitHub repository.
 
----
-
-```md
 # Weather Detection Using the Degree
 
 This project focuses on detecting or predicting weather conditions using temperature (degree) data with the help of Machine Learning and Deep Learning techniques. It is built using Python and demonstrates how weather-related data can be analyzed and modeled effectively.
